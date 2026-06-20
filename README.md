@@ -1,30 +1,38 @@
-# yus
+<h1 align="center">yus</h1>
 
-<p align="left"><img src="logo.svg" width="56" alt="yus logo"></p>
+<p align="center">
+  <img src="logo.svg" width="56" alt="yus logo">
+</p>
 
-CLI launcher with a small config DSL. Run by alias, or browse in the TUI.
+<p align="center">CLI launcher with a small config DSL.<br>Run by alias, or browse in the TUI.</p>
 
-## install
+## quick start
 
 ```sh
 cargo install --path .
+yus              # open menu
+yus hi           # run alias
+yus edit         # edit config
 ```
 
-## use
+First run seeds `~/.config/yus/actions.yus` from [examples/actions.yus](examples/actions.yus).
 
-```sh
-yus          # menu
-yus hi       # run alias
-yus edit     # edit ~/.config/yus/actions.yus
+Add an action:
+
+```yus
+demo
+    hello
+        alias hi
+        cmd echo hello from yus
 ```
 
-First run creates `~/.config/yus/actions.yus` from [examples/actions.yus](examples/actions.yus).
+Then `yus hi` runs it. Keys in the menu: `j`/`k` nav, `Enter` run, `e` edit, `n` new.
 
 ## config
 
-Indentation-based properties: `alias`, `cmd`, `hotkey`. See the example file.
+Indentation-based blocks with `alias`, `cmd`, and optional `hotkey`. See the [example file](examples/actions.yus).
 
-Optional: copy [editor/nvim](editor/nvim) into `~/.config/nvim` for syntax highlighting.
+Optional: [editor/nvim](editor/nvim) for syntax highlighting.
 
 ## license
 
