@@ -1,0 +1,23 @@
+// yus actions — quick launcher config
+//
+// Structure:
+//   namespace          column 0
+//     entry-id         descriptive name (4 spaces)
+//       alias …        short CLI mnemonic (8 spaces)
+//       cmd …          shell command
+//       hotkey …       TUI hotkey (single char)
+//
+// Run: yus <alias> | bare yus for menu
+
+system
+    btop
+
+shell
+    edit-shell-rc
+        alias erc
+        cmd $EDITOR ~/.zshrc
+
+demo
+    hello
+        alias hi
+        cmd echo hello from yus

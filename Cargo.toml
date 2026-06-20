@@ -1,0 +1,17 @@
+[package]
+name = "yus"
+version = "0.1.0"
+edition = "2021"
+description = "CLI launcher with a small config DSL"
+license = "GPL-3.0-or-later"
+readme = "README.md"
+repository = "https://github.com/exoad/yus"
+keywords = ["cli", "launcher", "tui"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+ratatui = "0.28"
+crossterm = "0.28"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+dirs = "6"
